@@ -1,5 +1,21 @@
 # Changelog
 
+## [7.1.3](https://github.com/Apollogeddon/forgejs/compare/v7.1.2...v7.1.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **ci:** give the pages package stage empty permissions, as it needs none ([432d98e](https://github.com/Apollogeddon/forgejs/commit/432d98e02824f38f27a2c1008c051d36a82da1bb))
+* **ci:** upload the pages artifact a job before deploy, so deploy-pages finds it listed ([3edc01c](https://github.com/Apollogeddon/forgejs/commit/3edc01c0e6226adb3fecc149b0723b1389ddf59a))
+* **ci:** upload the pages artifact a job before deploy, so deploy-pages finds it listed ([ebabf63](https://github.com/Apollogeddon/forgejs/commit/ebabf638da984b0b55a2f2654af51b00a7c64de8))
+* **deps:** bump js-yaml from 5.5.0 to 5.5.1 in the js-yaml group ([#286](https://github.com/Apollogeddon/forgejs/issues/286)) ([3c91f15](https://github.com/Apollogeddon/forgejs/commit/3c91f15f2e270b7dcdd702f31ff7f4a77ae643a4))
+* **deps:** bump the commitlint group with 2 updates ([#283](https://github.com/Apollogeddon/forgejs/issues/283)) ([4655450](https://github.com/Apollogeddon/forgejs/commit/465545088bcbc49b27b3caa42f9946daefe046e5))
+* **deps:** bump the dependencies group across 1 directory with 3 updates ([#284](https://github.com/Apollogeddon/forgejs/issues/284)) ([57fca75](https://github.com/Apollogeddon/forgejs/commit/57fca757c2e7160b674c4a6d2afba3afaaf064f2))
+* **deps:** bump the dependencies group with 2 updates ([#276](https://github.com/Apollogeddon/forgejs/issues/276)) ([1e62b24](https://github.com/Apollogeddon/forgejs/commit/1e62b2464e1d617a202068b002809c87a512c1b2))
+* **deps:** bump the dependencies group with 4 updates ([#287](https://github.com/Apollogeddon/forgejs/issues/287)) ([3316fae](https://github.com/Apollogeddon/forgejs/commit/3316faef1a8676f7b54399328ee30b20601b6f57))
+* **deps:** bump the vitest group across 1 directory with 2 updates ([#275](https://github.com/Apollogeddon/forgejs/issues/275)) ([c745966](https://github.com/Apollogeddon/forgejs/commit/c745966ba0b0ceca93b90305bd2b7e5903e5de9b))
+* **deps:** bump the vitest group with 2 updates ([#282](https://github.com/Apollogeddon/forgejs/issues/282)) ([01e749c](https://github.com/Apollogeddon/forgejs/commit/01e749cfa1c8f1970117cf816e697d5e42236099))
+
 ## [7.1.2](https://github.com/Apollogeddon/forgejs/compare/v7.1.1...v7.1.2) (2026-11-26)
 
 
