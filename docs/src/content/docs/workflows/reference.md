@@ -43,7 +43,7 @@ The three share their first four stages, job for job:
 | `scan_runs_on` | `''` | Runner label for the `scan (osv)` stage, which runs in OSV-Scanner's image: a Linux runner that can run a job container, such as GitHub's hosted runners or a Kubernetes-mode runner set. Empty uses GitHub's `ubuntu-latest` in a private repository and `runs_on` in a public one |
 | `working_directory` | `'.'` | Directory holding `package.json`, relative to the repository root without a leading `./` |
 | `node_version` | `''` | Node.js version for every job. Empty reads the project's `.nvmrc`, and without one uses forgejs's default; see [Node.js version](/forgejs/docs/configuration#nodejs-version) |
-| `enable_secrets` | `true` | Run the Gitleaks secret scan |
+| `enable_secrets` | `true` | Run the Gitleaks secret scan (not on a `repository_dispatch`, such as `merge`'s `auto-merged`, which Gitleaks refuses: its commit was scanned on its pull request) |
 | `run_tests` | `true` | Run the test stage; `init --no-testing` sets it to `false` |
 | `build_env_vars` | `''` | Lines written to `.env` before the build |
 | `artifact_name` | `'dist'` | Name of the build artifact, which `publish`, `debian` and `pages` download |
