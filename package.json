@@ -58,7 +58,7 @@
     "prepublishOnly": "npm run build && npm run type && npm run test && npm run publint"
   },
   "dependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@types/node": "26.6.12",
@@ -66,10 +66,10 @@
     "lefthook": "2.3.3",
     "publint": "0.3.25",
     "snodeb": "1.1.4",
-    "tsdown": "0.23.10",
+    "tsdown": "0.23.11",
     "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "vite": "8.4.4",
+    "vite": "8.4.5",
     "vitest": "5.1.2"
   },
   "devDependencies": {
